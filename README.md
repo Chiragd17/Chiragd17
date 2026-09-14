@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Myself Chirag, 
+
+I'm a Computer Science Engineering student working toward becoming an **AI/ML Engineer**. I'm currently learning Python, exploring how AI and Machine Learning work behind the scenes, and building small projects to turn what I learn into practice.
+
